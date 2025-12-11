@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Booking</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <a href="index.html" class="header__logo">ArtPortfolio</a>
+            <div class="header__mobile-toggle">☰</div>
+            <nav class="header__nav">
+                <ul class="nav-menu">
+                    <li class="nav-menu__item"><a href="index.html" class="nav-menu__link">Home</a></li>
+                    <li class="nav-menu__item"><a href="about.html" class="nav-menu__link">About</a></li>
+                    <li class="nav-menu__item">
+                        <a href="#" class="nav-menu__link">Work ▾</a>
+                        <ul class="nav-menu__submenu">
+                            <li class="nav-menu__subitem"><a href="products.html" class="nav-menu__sublink">Shop</a></li>
+                            <li class="nav-menu__subitem"><a href="gallery.html" class="nav-menu__sublink">Gallery</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-menu__item"><a href="booking.html" class="nav-menu__link nav-menu__link--active">Booking</a></li>
+                    <li class="nav-menu__item"><a href="contacts.html" class="nav-menu__link">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="breadcrumbs">
+            <a href="index.html" class="breadcrumbs__link">Home</a>
+            <span class="breadcrumbs__separator">/</span>
+            <span>Booking</span>
+        </div>
+
+        <h1>Book an Appointment</h1>
+        <p>Select a date and available slot to book a private viewing or photo shoot.</p>
+
+        <div id="calendar-grid" style="margin: 20px 0;">
+            <!-- Dates injected by JS -->
+        </div>
+
+        <div id="slots-container" style="margin: 20px 0;">
+            <!-- Slots injected by JS -->
+        </div>
+
+        <form id="booking-form" style="max-width: 500px; margin-top: 30px;">
+            <input type="hidden" id="selected-date">
+            <input type="hidden" id="selected-time">
+            
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required>
+            </div>
+            
+            <button type="submit" class="btn">Confirm Booking</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2023 ArtPortfolio. All rights reserved.</p>
+    </footer>
+
+    <script type="module">
+        import Menu from '../js/menu.js';
+        import Booking from '../js/booking.js';
+
+        new Menu();
+        new Booking();
+    </script>
+</body>
+</html>

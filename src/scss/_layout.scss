@@ -1,0 +1,113 @@
+@import 'variables';
+@import 'mixins';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-main;
+  font-size: $font-size-base;
+  line-height: 1.6;
+  background-color: $background-color;
+  color: $primary-color;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: $font-heading;
+    margin-bottom: $spacing-unit * 2;
+    color: $primary-color;
+}
+
+main {
+  flex: 1;
+  @include container;
+  padding-top: $spacing-unit * 4;
+  padding-bottom: $spacing-unit * 6;
+}
+
+.header {
+  background-color: $white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+
+  &__container {
+    @include container;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+  }
+
+  &__logo {
+    font-family: $font-heading;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: $primary-color;
+    text-decoration: none;
+    letter-spacing: 1px;
+    
+    &:hover {
+        color: $accent-color;
+    }
+  }
+
+  &__nav {
+    display: none;
+    
+    @include respond-to(tablet) {
+      display: block;
+    }
+  }
+
+  &__mobile-toggle {
+    display: block;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: $primary-color;
+    
+    @include respond-to(tablet) {
+      display: none;
+    }
+  }
+}
+
+.footer {
+  background-color: $dark;
+  color: $white;
+  padding: $spacing-unit * 6 0;
+  margin-top: auto;
+  text-align: center;
+  font-size: 0.9rem;
+  
+  a {
+      color: $white;
+      text-decoration: underline;
+      
+      &:hover {
+          color: $accent-color;
+      }
+  }
+}
+
+// Grid System Helper
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.col {
+  padding: 0 15px;
+  flex: 1;
+  min-width: 300px; // Ensure columns stack on mobile if too small
+  margin-bottom: 20px;
+}

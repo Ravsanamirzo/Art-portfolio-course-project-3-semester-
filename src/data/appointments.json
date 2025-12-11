@@ -1,0 +1,7 @@
+[
+  { "date": "2023-11-01", "time": "10:00", "status": "booked" },
+  { "date": "2023-11-01", "time": "14:00", "status": "available" },
+  { "date": "2023-11-02", "time": "11:00", "status": "available" },
+  { "date": "2023-11-03", "time": "09:00", "status": "booked" },
+  { "date": "2023-11-03", "time": "15:00", "status": "available" }
+]

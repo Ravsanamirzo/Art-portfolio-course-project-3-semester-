@@ -1,0 +1,17 @@
+[
+  { "id": 1, "name": "Abstract Dreams", "category": "Painting", "price": 500, "image": "https://picsum.photos/300/300?random=1" },
+  { "id": 2, "name": "Modern Sculpture", "category": "Sculpture", "price": 1200, "image": "https://picsum.photos/300/300?random=2" },
+  { "id": 3, "name": "Digital Landscape", "category": "Digital Art", "price": 300, "image": "https://picsum.photos/300/300?random=3" },
+  { "id": 4, "name": "Sunset Photography", "category": "Photography", "price": 150, "image": "https://picsum.photos/300/300?random=4" },
+  { "id": 5, "name": "Ceramic Vase", "category": "Crafts", "price": 80, "image": "https://picsum.photos/300/300?random=5" },
+  { "id": 6, "name": "Oil Portrait", "category": "Painting", "price": 800, "image": "https://picsum.photos/300/300?random=6" },
+  { "id": 7, "name": "Bronze Figure", "category": "Sculpture", "price": 2500, "image": "https://picsum.photos/300/300?random=7" },
+  { "id": 8, "name": "Neon City", "category": "Digital Art", "price": 400, "image": "https://picsum.photos/300/300?random=8" },
+  { "id": 9, "name": "Nature Close-up", "category": "Photography", "price": 120, "image": "https://picsum.photos/300/300?random=9" },
+  { "id": 10, "name": "Handmade Jewelry", "category": "Crafts", "price": 200, "image": "https://picsum.photos/300/300?random=10" },
+  { "id": 11, "name": "Watercolor Flowers", "category": "Painting", "price": 250, "image": "https://picsum.photos/300/300?random=11" },
+  { "id": 12, "name": "Metal Structure", "category": "Sculpture", "price": 1800, "image": "https://picsum.photos/300/300?random=12" },
+  { "id": 13, "name": "Pixel Character", "category": "Digital Art", "price": 50, "image": "https://picsum.photos/300/300?random=13" },
+  { "id": 14, "name": "Urban Life", "category": "Photography", "price": 180, "image": "https://picsum.photos/300/300?random=14" },
+  { "id": 15, "name": "Woven Tapestry", "category": "Crafts", "price": 350, "image": "https://picsum.photos/300/300?random=15" }
+]

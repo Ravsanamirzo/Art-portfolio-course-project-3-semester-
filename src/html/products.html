@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Products</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <a href="index.html" class="header__logo">ArtPortfolio</a>
+            <div class="header__mobile-toggle">☰</div>
+            <nav class="header__nav">
+                <ul class="nav-menu">
+                    <li class="nav-menu__item"><a href="index.html" class="nav-menu__link">Home</a></li>
+                    <li class="nav-menu__item"><a href="about.html" class="nav-menu__link">About</a></li>
+                    <li class="nav-menu__item">
+                        <a href="#" class="nav-menu__link nav-menu__link--active">Work ▾</a>
+                        <ul class="nav-menu__submenu">
+                            <li class="nav-menu__subitem"><a href="products.html" class="nav-menu__sublink">Shop</a></li>
+                            <li class="nav-menu__subitem"><a href="gallery.html" class="nav-menu__sublink">Gallery</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-menu__item"><a href="booking.html" class="nav-menu__link">Booking</a></li>
+                    <li class="nav-menu__item"><a href="contacts.html" class="nav-menu__link">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="breadcrumbs">
+            <a href="index.html" class="breadcrumbs__link">Home</a>
+            <span class="breadcrumbs__separator">/</span>
+            <span>Products</span>
+        </div>
+
+        <h1>Shop</h1>
+
+        <div class="filters-container" style="margin-bottom: 20px;">
+            <div class="row">
+                <div class="col">
+                    <div class="form-group">
+                        <label for="search">Search</label>
+                        <input type="text" id="search" placeholder="Search products...">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="form-group">
+                        <label for="filter">Category</label>
+                        <select id="filter">
+                            <option value="all">All Categories</option>
+                            <option value="Painting">Painting</option>
+                            <option value="Sculpture">Sculpture</option>
+                            <option value="Digital Art">Digital Art</option>
+                            <option value="Photography">Photography</option>
+                            <option value="Crafts">Crafts</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="form-group">
+                        <label for="sort">Sort By</label>
+                        <select id="sort">
+                            <option value="default">Default</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                            <option value="name-asc">Name: A-Z</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="products-grid" class="gallery">
+            <!-- Populated by JS -->
+        </div>
+
+        <div id="pagination-controls" class="pagination">
+            <!-- Populated by JS -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2023 ArtPortfolio. All rights reserved.</p>
+    </footer>
+
+    <script type="module">
+        import Menu from '../js/menu.js';
+        import Gallery from '../js/gallery.js';
+
+        new Menu();
+        // Initialize Gallery as Products (isProduct = true)
+        new Gallery('products-grid', true);
+    </script>
+</body>
+</html>
