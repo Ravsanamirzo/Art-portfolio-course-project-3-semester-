@@ -14,11 +14,11 @@ export default class Pagination {
   }
 
   updateItems(newItems) {
-      this.items = newItems;
-      this.currentPage = 1;
-      this.totalPages = Math.ceil(this.items.length / this.itemsPerPage);
-      this.renderPage(1);
-      this.renderControls();
+    this.items = newItems;
+    this.currentPage = 1;
+    this.totalPages = Math.ceil(this.items.length / this.itemsPerPage);
+    this.renderPage(1);
+    this.renderControls();
   }
 
   renderPage(page) {
@@ -38,7 +38,7 @@ export default class Pagination {
     prevBtn.className = 'pagination__btn';
     prevBtn.innerText = 'Prev';
     prevBtn.onclick = () => {
-        if (this.currentPage > 1) this.renderPage(this.currentPage - 1);
+      if (this.currentPage > 1) this.renderPage(this.currentPage - 1);
     };
     this.container.appendChild(prevBtn);
 
@@ -49,16 +49,16 @@ export default class Pagination {
     nextBtn.className = 'pagination__btn';
     nextBtn.innerText = 'Next';
     nextBtn.onclick = () => {
-        if (this.currentPage < this.totalPages) this.renderPage(this.currentPage + 1);
+      if (this.currentPage < this.totalPages) this.renderPage(this.currentPage + 1);
     };
     this.container.appendChild(nextBtn);
-    
+
     this.updateControls();
   }
 
   updateControls() {
-      if(this.pageInfo) {
-          this.pageInfo.innerText = ` Page ${this.currentPage} of ${this.totalPages} `;
-      }
+    if (this.pageInfo) {
+      this.pageInfo.innerText = ` Page ${this.currentPage} of ${this.totalPages} `;
+    }
   }
 }

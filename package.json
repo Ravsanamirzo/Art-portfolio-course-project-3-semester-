@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "jest",
-    "compile": "sass src/scss:src/css",
-    "lint": "eslint src/js && stylelint src/scss/**/*.scss"
+    "compile": "sass styles/main.scss:dist/style.css",
+    "lint": "eslint js && stylelint styles/**/*.scss"
   },
   "keywords": [],
   "author": "",

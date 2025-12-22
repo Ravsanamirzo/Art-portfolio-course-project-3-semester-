@@ -8,17 +8,17 @@ export default class Slider {
 
   init() {
     if (!this.container) return;
-    
+
     this.container.innerHTML = `
       <div class="slider__track">
-        ${this.images.map(img => `
+        ${this.images.map((img) => `
           <div class="slider__slide">
             <img src="${img}" alt="Slide">
           </div>
         `).join('')}
       </div>
     `;
-    
+
     this.track = this.container.querySelector('.slider__track');
     this.startAutoPlay();
   }
@@ -32,7 +32,7 @@ export default class Slider {
 
   updateSlide() {
     if (this.track) {
-        this.track.style.transform = `translateX(-${this.currentSlide * 100}%)`;
+      this.track.style.transform = `translateX(-${this.currentSlide * 100}%)`;
     }
   }
 }

@@ -11,35 +11,36 @@ export default class Gallery {
 
   async init() {
     if (!this.container) return;
-    
+
     const url = this.isProduct ? '../data/products.json' : '../data/gallery.json';
     const data = await API.fetchData(url);
-    
+
     if (data) {
       this.allItems = data;
-      
+
       // Initialize Pagination
       this.pagination = new Pagination(
-          data, 
-          10, 
-          '#pagination-controls', 
-          (items) => this.render(items)
+        data,
+        10,
+        '#pagination-controls',
+        (items) => this.render(items),
       );
       this.pagination.init();
 
       // Initialize Filters
+      // eslint-disable-next-line no-new
       new Filters(data, (filteredItems) => {
-          this.pagination.updateItems(filteredItems);
+        this.pagination.updateItems(filteredItems);
       });
     }
   }
 
   render(items) {
     this.container.innerHTML = '';
-    items.forEach(item => {
+    items.forEach((item) => {
       const el = document.createElement('div');
       el.className = this.isProduct ? 'card' : 'gallery__item';
-      
+
       if (this.isProduct) {
         el.innerHTML = `
           <div class="card__image-wrapper">
@@ -60,7 +61,7 @@ export default class Gallery {
           </div>
         `;
       }
-      
+
       this.container.appendChild(el);
     });
   }

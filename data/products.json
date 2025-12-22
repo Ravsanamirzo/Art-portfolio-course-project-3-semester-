@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Print: Water Lilies and Japanese Bridge", "category": "Painting", "price": 180, "image": "../assets/images/monet/monet-japanese-bridge.jpg" },
+  { "id": 2, "name": "Print: Water Lilies (1917–1919)", "category": "Painting", "price": 160, "image": "../assets/images/monet/monet-water-lilies-1917-1919.jpg" },
+  { "id": 3, "name": "Print: The Japanese Bridge (1919)", "category": "Painting", "price": 170, "image": "../assets/images/monet/monet-japanese-bridge-1919.jpg" },
+  { "id": 4, "name": "Print: Water Lilies – The Clouds", "category": "Painting", "price": 190, "image": "../assets/images/monet/monet-water-lilies-clouds.jpg" },
+  { "id": 5, "name": "Print: Impression, Sunrise", "category": "Painting", "price": 200, "image": "../assets/images/monet/monet-impression-sunrise.jpg" },
+  { "id": 6, "name": "Poster: Water Lilies (Monet)", "category": "Painting", "price": 60, "image": "../assets/images/monet/monet-water-lilies-1917-1919.jpg" },
+  { "id": 7, "name": "Canvas: Japanese Bridge", "category": "Painting", "price": 220, "image": "../assets/images/monet/monet-japanese-bridge-1919.jpg" },
+  { "id": 8, "name": "Canvas: Water Lilies – Clouds", "category": "Painting", "price": 230, "image": "../assets/images/monet/monet-water-lilies-clouds.jpg" }
+]

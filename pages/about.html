@@ -1,25 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio - About</title>
-    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../dist/style.css">
 </head>
+
 <body>
     <header class="header">
         <div class="header__container">
-            <a href="index.html" class="header__logo">ArtPortfolio</a>
-            <div class="header__mobile-toggle">☰</div>
+            <a href="../index.html" class="header__logo">ArtPortfolio</a>
+            <div class="header__mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
             <nav class="header__nav">
                 <ul class="nav-menu">
-                    <li class="nav-menu__item"><a href="index.html" class="nav-menu__link">Home</a></li>
-                    <li class="nav-menu__item"><a href="about.html" class="nav-menu__link nav-menu__link--active">About</a></li>
+                    <li class="nav-menu__item"><a href="../index.html" class="nav-menu__link">Home</a></li>
+                    <li class="nav-menu__item"><a href="about.html"
+                            class="nav-menu__link nav-menu__link--active">About</a></li>
                     <li class="nav-menu__item">
                         <a href="#" class="nav-menu__link">Work ▾</a>
                         <ul class="nav-menu__submenu">
-                            <li class="nav-menu__subitem"><a href="products.html" class="nav-menu__sublink">Shop</a></li>
-                            <li class="nav-menu__subitem"><a href="gallery.html" class="nav-menu__sublink">Gallery</a></li>
+                            <li class="nav-menu__subitem"><a href="products.html" class="nav-menu__sublink">Shop</a>
+                            </li>
+                            <li class="nav-menu__subitem"><a href="gallery.html" class="nav-menu__sublink">Gallery</a>
+                            </li>
                         </ul>
                     </li>
                     <li class="nav-menu__item"><a href="booking.html" class="nav-menu__link">Booking</a></li>
@@ -31,19 +43,21 @@
 
     <main>
         <div class="breadcrumbs">
-            <a href="index.html" class="breadcrumbs__link">Home</a>
+            <a href="../index.html" class="breadcrumbs__link">Home</a>
             <span class="breadcrumbs__separator">/</span>
             <span>About</span>
         </div>
 
         <h1>About the Artist</h1>
-        
+
         <div class="row">
             <div class="col">
-                <img src="https://picsum.photos/500/500?grayscale" alt="Artist Portrait" style="width:100%; border-radius:8px;">
+                <img src="../assets/images/artist.jpg" alt="Artist Portrait"
+                    style="width:100%; border-radius:8px;">
             </div>
             <div class="col">
-                <p>Hello! I am a passionate artist and photographer dedicated to capturing the beauty of the world through my lens and canvas.</p>
+                <p>Hello! I am a passionate artist and photographer dedicated to capturing the beauty of the world
+                    through my lens and canvas.</p>
                 <p>My work explores the intersection of nature, urban life, and human emotion.</p>
                 <p>Feel free to browse my gallery or visit the shop to purchase original pieces.</p>
             </div>
@@ -59,4 +73,5 @@
         new Menu();
     </script>
 </body>
+
 </html>

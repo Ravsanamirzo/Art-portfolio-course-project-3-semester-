@@ -4,26 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio - Home</title>
-    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="dist/style.css">
 </head>
 <body>
     <header class="header">
         <div class="header__container">
             <a href="index.html" class="header__logo">ArtPortfolio</a>
-            <div class="header__mobile-toggle">☰</div>
+            <div class="header__mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
             <nav class="header__nav">
                 <ul class="nav-menu">
                     <li class="nav-menu__item"><a href="index.html" class="nav-menu__link nav-menu__link--active">Home</a></li>
-                    <li class="nav-menu__item"><a href="about.html" class="nav-menu__link">About</a></li>
+                    <li class="nav-menu__item"><a href="pages/about.html" class="nav-menu__link">About</a></li>
                     <li class="nav-menu__item">
                         <a href="#" class="nav-menu__link">Work ▾</a>
                         <ul class="nav-menu__submenu">
-                            <li class="nav-menu__subitem"><a href="products.html" class="nav-menu__sublink">Shop</a></li>
-                            <li class="nav-menu__subitem"><a href="gallery.html" class="nav-menu__sublink">Gallery</a></li>
+                            <li class="nav-menu__subitem"><a href="pages/products.html" class="nav-menu__sublink">Shop</a></li>
+                            <li class="nav-menu__subitem"><a href="pages/gallery.html" class="nav-menu__sublink">Gallery</a></li>
                         </ul>
                     </li>
-                    <li class="nav-menu__item"><a href="booking.html" class="nav-menu__link">Booking</a></li>
-                    <li class="nav-menu__item"><a href="contacts.html" class="nav-menu__link">Contacts</a></li>
+                    <li class="nav-menu__item"><a href="pages/booking.html" class="nav-menu__link">Booking</a></li>
+                    <li class="nav-menu__item"><a href="pages/contacts.html" class="nav-menu__link">Contacts</a></li>
                 </ul>
             </nav>
         </div>
@@ -47,14 +51,14 @@
     </footer>
 
     <script type="module">
-        import Menu from '../js/menu.js';
-        import Slider from '../js/slider.js';
+        import Menu from './js/menu.js';
+        import Slider from './js/slider.js';
 
         new Menu();
         new Slider('#hero-slider', [
-            'https://picsum.photos/1200/400?random=10',
-            'https://picsum.photos/1200/400?random=20',
-            'https://picsum.photos/1200/400?random=30'
+            'assets/images/monet/monet-japanese-bridge.jpg',
+            'assets/images/monet/monet-water-lilies-1917-1919.jpg',
+            'assets/images/monet/monet-japanese-bridge-1919.jpg'
         ]);
     </script>
 </body>

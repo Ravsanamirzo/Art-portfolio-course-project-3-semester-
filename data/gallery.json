@@ -1,0 +1,14 @@
+[
+  { "id": 1, "title": "Water Lilies and Japanese Bridge (Monet)", "image": "../assets/images/monet/monet-japanese-bridge.jpg", "size": "large" },
+  { "id": 2, "title": "Water Lilies, 1917–1919 (Monet)", "image": "../assets/images/monet/monet-water-lilies-1917-1919.jpg", "size": "large" },
+  { "id": 3, "title": "The Japanese Bridge, 1919 (Monet)", "image": "../assets/images/monet/monet-japanese-bridge-1919.jpg", "size": "medium" },
+  { "id": 4, "title": "Water Lilies – The Clouds (Monet)", "image": "../assets/images/monet/monet-water-lilies-clouds.jpg", "size": "large" },
+  { "id": 5, "title": "Impression, Sunrise (Monet)", "image": "../assets/images/monet/monet-impression-sunrise.jpg", "size": "medium" },
+  { "id": 6, "title": "Water Lilies and Japanese Bridge (Detail)", "image": "../assets/images/monet/monet-japanese-bridge.jpg", "size": "small" },
+  { "id": 7, "title": "Japanese Bridge (Monet)", "image": "../assets/images/monet/monet-japanese-bridge-1919.jpg", "size": "small" },
+  { "id": 8, "title": "Water Lilies, 1917–1919 (Alt)", "image": "../assets/images/monet/monet-water-lilies-1917-1919.jpg", "size": "medium" },
+  { "id": 9, "title": "Water Lilies – The Clouds (Alt)", "image": "../assets/images/monet/monet-water-lilies-clouds.jpg", "size": "small" },
+  { "id": 10, "title": "Impression, Sunrise (Alt)", "image": "../assets/images/monet/monet-impression-sunrise.jpg", "size": "large" },
+  { "id": 11, "title": "Water Lilies (Monet)", "image": "../assets/images/monet/monet-water-lilies-1917-1919.jpg", "size": "medium" },
+  { "id": 12, "title": "Japanese Bridge (Monet)", "image": "../assets/images/monet/monet-japanese-bridge.jpg", "size": "large" }
+]

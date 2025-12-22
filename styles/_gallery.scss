@@ -1,5 +1,5 @@
-@import 'variables';
-@import 'mixins';
+@use 'variables' as *;
+@use 'mixins' as *;
 
 .gallery {
   display: grid;
@@ -11,17 +11,17 @@
     position: relative;
     overflow: hidden;
     border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    
-    // Maintain aspect ratio or fixed height if needed, 
-    // but requirements say 300x300 gallery. 
-    // "Option for when the original images are different sizes" -> handled by object-fit
-    height: 300px; 
-    
+    box-shadow: 0 2px 5px rgb(0 0 0 / 10%);
+    /* Maintain aspect ratio or fixed height if needed, 
+       but requirements say 300x300 gallery. 
+       "Option for when the original images are different sizes" -> handled by object-fit */
+    height: 300px;
+
     img {
       width: 100%;
       height: 100%;
-      object-fit: cover; // Crucial for requirement
+      object-fit: cover;
+      /* Crucial for requirement */
       transition: transform 0.3s;
     }
 
@@ -35,7 +35,7 @@
     bottom: 0;
     left: 0;
     right: 0;
-    background: rgba(0,0,0,0.7);
+    background: rgb(0 0 0 / 70%);
     color: $white;
     padding: 10px;
     transform: translateY(100%);

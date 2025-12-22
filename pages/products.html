@@ -1,25 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Gallery</title>
-    <link rel="stylesheet" href="../css/main.css">
+    <title>Portfolio - Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../dist/style.css">
 </head>
+
 <body>
     <header class="header">
         <div class="header__container">
-            <a href="index.html" class="header__logo">ArtPortfolio</a>
+            <a href="../index.html" class="header__logo">ArtPortfolio</a>
             <div class="header__mobile-toggle">☰</div>
             <nav class="header__nav">
                 <ul class="nav-menu">
-                    <li class="nav-menu__item"><a href="index.html" class="nav-menu__link">Home</a></li>
+                    <li class="nav-menu__item"><a href="../index.html" class="nav-menu__link">Home</a></li>
                     <li class="nav-menu__item"><a href="about.html" class="nav-menu__link">About</a></li>
                     <li class="nav-menu__item">
                         <a href="#" class="nav-menu__link nav-menu__link--active">Work ▾</a>
                         <ul class="nav-menu__submenu">
-                            <li class="nav-menu__subitem"><a href="products.html" class="nav-menu__sublink">Shop</a></li>
-                            <li class="nav-menu__subitem"><a href="gallery.html" class="nav-menu__sublink">Gallery</a></li>
+                            <li class="nav-menu__subitem"><a href="products.html" class="nav-menu__sublink">Shop</a>
+                            </li>
+                            <li class="nav-menu__subitem"><a href="gallery.html" class="nav-menu__sublink">Gallery</a>
+                            </li>
                         </ul>
                     </li>
                     <li class="nav-menu__item"><a href="booking.html" class="nav-menu__link">Booking</a></li>
@@ -31,29 +38,31 @@
 
     <main>
         <div class="breadcrumbs">
-            <a href="index.html" class="breadcrumbs__link">Home</a>
+            <a href="../index.html" class="breadcrumbs__link">Home</a>
             <span class="breadcrumbs__separator">/</span>
-            <span>Gallery</span>
+            <span>Products</span>
         </div>
 
-        <h1>Photo Gallery</h1>
+        <h1>Shop</h1>
 
         <div class="filters-container" style="margin-bottom: 20px;">
             <div class="row">
                 <div class="col">
                     <div class="form-group">
                         <label for="search">Search</label>
-                        <input type="text" id="search" placeholder="Search gallery...">
+                        <input type="text" id="search" placeholder="Search products...">
                     </div>
                 </div>
                 <div class="col">
                     <div class="form-group">
-                        <label for="filter">Size</label>
+                        <label for="filter">Category</label>
                         <select id="filter">
-                            <option value="all">All Sizes</option>
-                            <option value="small">Small</option>
-                            <option value="medium">Medium</option>
-                            <option value="large">Large</option>
+                            <option value="all">All Categories</option>
+                            <option value="Painting">Painting</option>
+                            <option value="Sculpture">Sculpture</option>
+                            <option value="Digital Art">Digital Art</option>
+                            <option value="Photography">Photography</option>
+                            <option value="Crafts">Crafts</option>
                         </select>
                     </div>
                 </div>
@@ -62,14 +71,16 @@
                         <label for="sort">Sort By</label>
                         <select id="sort">
                             <option value="default">Default</option>
-                            <option value="name-asc">Title: A-Z</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                            <option value="name-asc">Name: A-Z</option>
                         </select>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div id="gallery-grid" class="gallery">
+        <div id="products-grid" class="gallery">
             <!-- Populated by JS -->
         </div>
 
@@ -87,8 +98,9 @@
         import Gallery from '../js/gallery.js';
 
         new Menu();
-        // Initialize Gallery as Gallery (isProduct = false)
-        new Gallery('gallery-grid', false);
+        // Initialize Gallery as Products (isProduct = true)
+        new Gallery('products-grid', true);
     </script>
 </body>
+
 </html>

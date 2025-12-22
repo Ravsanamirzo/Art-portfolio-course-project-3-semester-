@@ -4,6 +4,13 @@
     "no-empty-source": null,
     "at-rule-no-unknown": null,
     "selector-class-pattern": null,
-    "import-notation": "string"
+    "import-notation": "string",
+    "no-invalid-double-slash-comments": null,
+    "media-query-no-invalid": null,
+    "property-no-unknown": null,
+    "declaration-property-value-no-unknown": null,
+    "no-invalid-position-declaration": null,
+    "comment-empty-line-before": null,
+    "no-descending-specificity": null
   }
 }
